@@ -14,8 +14,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-          os: [ubuntu-latest, windows-latest]
+          os: [ubuntu-latest, windows-latest, windows-11-arm]
           node-version: [14.x, 16.x, 18.x, 20.x, 22.x, 24.x, 26.x]
+          exclude:
+            # Node.js has no Windows ARM64 builds before version 20
+            - os: windows-11-arm
+              node-version: 14.x
+            - os: windows-11-arm
+              node-version: 16.x
+            - os: windows-11-arm
+              node-version: 18.x
 
     steps:
         - uses: actions/checkout@v2
