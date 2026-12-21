@@ -80,7 +80,6 @@
     "grunt-eslint": "^23.0.0",
     "grunt-shell": "^3.0.1",
     "grunt-ts": "^6.0.0-beta.22",
-    "grunt-typedoc": "^0.2.4",
     "mocha": "^6.2.3",
     "mocha-typescript": "^1.1.17",
     "nyc": "^14.1.1",
