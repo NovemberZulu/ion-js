@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-          os: [ubuntu-latest, windows-latest, windows-11-arm]
+          os: [ubuntu-latest, ubuntu-26.04-arm, windows-latest, windows-11-arm]
           node-version: [14.x, 16.x, 18.x, 20.x, 22.x, 24.x, 26.x]
           exclude:
             # Node.js has no Windows ARM64 builds before version 20
